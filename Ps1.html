@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill Calculator</title>
+    <link rel="stylesheet" type="text/css" href="./Ps1.css"></link>
+</head>
+<body>
+    <div class="container">
+    <h2>Electricity Bill Calculator</h2>
+    <div class="header">
+        <h3>Current tariff slabs :</h3>
+        <table border="2">
+            <tr>
+                <th>Units</th>
+                <th>Rate Per Unit</th>
+            </tr>
+            <tr>
+                <td>0-100</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td>101-200</td>
+                <td>7</td>
+            </tr>
+            <tr>
+                <td>201 and above</td>
+                <td>10</td>
+            </tr>
+        </table>
+    </div>
+    <div class="section">
+        <h3>Enter Units Consumed :</h3>
+        <input id="input"  type="text" placeholder="units Consumed">
+        <button class="btn-submit" onclick="calculateBill()">Calculate</button>
+        <h3 id="result"></h3>
+        <h2>&copy;-P. Dheeraj -2500030162</h2>
+    </div>
+    </div>
+    
+    <script src="./Ps1.js">
+
+    </script>
+</body>
+</html>
